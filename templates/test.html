@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elisha'sAI</title>
+</head>
+<!-- document -->
+<body>
+    <h1>Custom AI and Companion</h1>
+   <input type="text" id="text-input"> 
+   <button id="button">submit</button>
+
+   <div></div>
+
+   <ul></ul>
+</body>
+<!-- Javascript Section -->
+<script>
+    var textInput = document.getElementById('text-input')
+    var Button = document.getElementById('button')
+
+    function buttonClick(){
+        var testvari = [1]
+        console.log(testvari)
+    }  
+
+    const newButtonClick = () => {
+
+    }
+
+    Button.addEventListener('click', ()=> {
+        console.log('Without value: ' + textInput)
+        console.log('With value: ' + textInput.value)
+    })    
+</script>
+</html>

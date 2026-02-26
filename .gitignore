@@ -1,0 +1,57 @@
+# --- System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- IDEs and Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.settings/
+
+# --- Environment and Secrets ---
+# NEVER commit these!
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+auth.json
+
+# --- Logs and Diagnostics ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+logs/
+debug/
+
+# --- Dependency Folders ---
+node_modules/
+jspm_packages/
+bower_components/
+vendor/
+.venv/
+env/
+venv/
+ENV/
+
+# --- Build Outputs ---
+dist/
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# --- Documentation / Testing Tools ---
+.cache/
+.eslintcache
+.stylelintcache
+coverage/
+.nyc_output
